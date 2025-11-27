@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Pacientes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>Gestión de Presión Arterial y Medicamentos</header>
+
+  <div class="container">
+
+    <h2>Ingresar Inventario de Medicamentos</h2>
+    <div class="input-group">
+      <input type="number" id="med1" placeholder="Cantidad Medicina 1" />
+      <input type="number" id="med2" placeholder="Cantidad Medicina 2" />
+      <button onclick="iniciar()">Iniciar / Reiniciar</button>
+    </div>
+
+    <h2>Registrar Paciente</h2>
+    <div class="input-group">
+      <input type="number" id="sis" placeholder="Sistólica" />
+      <input type="number" id="dias" placeholder="Diastólica" />
+      <button onclick="agregar()">Agregar Paciente</button>
+    </div>
+
+    <table id="tablaPacientes">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Sistólica</th>
+          <th>Diastólica</th>
+          <th>Medicamento</th>
+          <th>Dosis</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="summary-box" id="resumen"></div>
+
+  </div>
+
+  <!-- Enlace al archivo JavaScript separado -->
+  <script src="app.js"></script>
+</body>
+</html>
